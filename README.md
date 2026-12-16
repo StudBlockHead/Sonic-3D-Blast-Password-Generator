@@ -1,11 +1,11 @@
-#  ____              _        _____ ____    ____  _           _    # 
-# / ___|  ___  _ __ (_) ___  |___ /|  _ \  | __ )| | __ _ ___| |_  #
-# \___ \ / _ \| '_ \| |/ __|   |_ \| | | | |  _ \| |/ _` / __| __| #
-#  ___) | (_) | | | | | (__   ___) | |_| | | |_) | | (_| \__ \ |_  #
-# |____/ \___/|_| |_|_|\___| |____/|____/  |____/|_|\__,_|___/\__| #
+  ____              _        _____ ____    ____  _           _    
+ / ___|  ___  _ __ (_) ___  |___ /|  _ \  | __ )| | __ _ ___| |_  
+ \___ \ / _ \| '_ \| |/ __|   |_ \| | | | |  _ \| |/ _` / __| __| 
+  ___) | (_) | | | | | (__   ___) | |_| | | |_) | | (_| \__ \ |_  
+ |____/ \___/|_| |_|_|\___| |____/|____/  |____/|_|\__,_|___/\__| 
                                                                  
-#  ==========[  P A S S W O R D   G E N E R A T O R  ]===========  #
-#    Support: Director's Cut  /  SEGA Channel  /  OpenSpinDrift    #
+  ==========[  P A S S W O R D   G E N E R A T O R  ]===========  
+    Support: Director's Cut  /  SEGA Channel  /  OpenSpinDrift    
 
 This is a password encoder and decoder (or for casuals, a generator and reader) made for Sonic 3D Blast, or Sonic 3D: Flickies' Island if you're outside North America, specifically for Jon Burton's Director's Cut romhack AND the SEGA Channel version of the game. It is not made for the original version of the game. It can also be used for OpenSpinDrift, the game's unofficial fan-made native port, granted you provide your own files to play that port.
 
