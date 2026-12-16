@@ -40,8 +40,9 @@ This is an unofficial, non-commercial fan tool not affiliated with SEGA, Travell
 All Sonic 3D Blast (Sonic 3D: Flickies' Island) names, fonts, graphics, and assets belong to
 their respective owners as listed below.
 
-- SEGA & Sonic Team – Original IP, characters, concept, and publishing (Genesis/Mega Drive, SEGA Channel, Saturn).
-- Traveller's Tales – Original game development, visuals, fonts, and the SEGA Channel/Saturn password systems.
+- SEGA & Sonic Team – Original IP, characters, concept, and publishing (Genesis/Mega Drive, SEGA Channel,
+Saturn).
+- Traveller's Tales – Original game development, visuals, fonts, and the SEGA Channel password systems.
 - SEGA Channel – Original cable-broadcast release.
 - Jon Burton (GameHut) – Sonic 3D: Director's Cut and its expanded password system.
 - Mr. Matt – OpenSpindrift multi-platform port and password re-implementation.
