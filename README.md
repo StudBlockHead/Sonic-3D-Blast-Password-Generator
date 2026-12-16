@@ -27,12 +27,14 @@ Similarly, the SEGA Channel password also depends on and contains your:
 - Sonic Medals
 - Chaos Emeralds
 
-It can also, reversibly and likewise, read passwords and tell you the exact conditions (already listed above), details and notes of the game it stores inside.
+It can also, reversibly and likewise, read passwords and tell you the exact conditions (listed above),
+details and notes of the game it stores inside.
 
 
 # Credits & Disclaimer
 
-This is an unofficial, non-commercial fan project and tool not affiliated with SEGA, Traveller's Tales or Sonic Team. All Sonic 3D Blast (Sonic 3D: Flickies' Island) names, fonts, graphics, and assets belong to their respective owners as listed below.
+This is an unofficial, non-commercial fan project and tool not affiliated with SEGA, Traveller's Tales or Sonic Team.
+All Sonic 3D Blast (Sonic 3D: Flickies' Island) names, fonts, graphics, and assets belong to their respective owners as listed below.
 
 - SEGA & Sonic Team – Original IP, characters, concept, and publishing (For Genesis/Mega Drive, SEGA Channel, and Saturn).
 - Traveller's Tales – Original game development, visuals, fonts, and the SEGA Channel/Saturn password systems.
