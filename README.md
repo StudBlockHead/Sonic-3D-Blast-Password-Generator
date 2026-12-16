@@ -10,9 +10,8 @@
 
 This is a password encoder and decoder (or for casuals, a generator and reader) made for Sonic 3D Blast,
 or Sonic 3D: Flickies' Island outside North America, specifically for Jon Burton's Director's Cut romhack
-AND the SEGA Channel version of the game. It is not made for the original version of it.
-It can also be used for OpenSpinDrift, its fan-made native port, granted you provide your own
-game files to play it.
+AND the SEGA Channel version of the game. It is not made for the original version of it. It can also be
+used for OpenSpinDrift, its fan-made native port, granted you provide your own game files to play it.
 
 For Director's Cut, it can generate a password based on the conditions you give it, may it be:
 - Campaign level reached (based more so as levels and less as Acts and Zones)
