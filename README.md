@@ -11,7 +11,8 @@
 This is a password encoder and decoder (or for casuals, a generator and reader) made for Sonic 3D Blast,
 or Sonic 3D: Flickies' Island outside North America, specifically for Jon Burton's Director's Cut romhack
 AND the SEGA Channel version of the game. It is not made for the original version of it.
-It can also be used for OpenSpinDrift, its fan-made native port, granted you provide your own files to play it.
+It can also be used for OpenSpinDrift, its fan-made native port, granted you provide your own
+game files to play it.
 
 For Director's Cut, it can generate a password based on the conditions you give it, may it be:
 - Campaign level reached (based more so as levels and less as Acts and Zones)
@@ -43,7 +44,7 @@ their respective owners as listed below.
 - SEGA & Sonic Team – Original IP, characters, concept, and publishing (Genesis/Mega Drive, SEGA Channel, Saturn).
 - Traveller's Tales – Original game development, visuals, fonts, and the SEGA Channel/Saturn password systems.
 - SEGA Channel – Original cable-broadcast release.
-- Jon Burton (GameHut) – *Sonic 3D: Director's Cut* and its expanded password system.
+- Jon Burton (GameHut) – Sonic 3D: Director's Cut and its expanded password system.
 - Mr. Matt – OpenSpindrift multi-platform port and password re-implementation.
 - Sonic Retro & TCRF – Reverse-engineering research and password documentation.
 
