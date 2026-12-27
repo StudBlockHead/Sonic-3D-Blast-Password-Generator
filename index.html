@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sonic 3D Blast DC Password Generator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Sonic 3D Blast &middot; Password Generator</h1>
+    <p class="sub" id="subtitle"></p>
+
+    <div class="tabs" id="modeTabs">
+      <button id="modeDC" class="active">Director's Cut</button>
+      <button id="modeSC">Sega Channel</button>
+    </div>
+
+    <div class="tabs">
+      <button id="rulesNormal" class="active">Normal play</button>
+      <button id="rulesUnhinged">Unhinged</button>
+    </div>
+    <p class="sub" id="rulesNote"></p>
+
+    <div class="tabs">
+      <button id="tabGenerate" class="active">Generate</button>
+      <button id="tabDecode">Decode</button>
+    </div>
+
+    <section id="panelGenerate">
+      <div class="card">
+        <div class="code-display" id="codeDisplay"></div>
+        <div class="row">
+          <button class="primary" id="copyBtn">Copy code</button>
+          <button id="randomBtn">Random</button>
+        </div>
+        <div class="note" id="copyMsg"></div>
+        <div class="note" id="pctMsg"></div>
+        <div class="note warn" id="warnMsg"></div>
+      </div>
+
+      <div class="card">
+        <div class="note note-spaced">Type these on the on-screen keyboard (numbers show the order):</div>
+        <div class="keyboard" id="keyboard"></div>
+      </div>
+
+      <div class="card hidden" id="scCard">
+        <div class="row">
+          <div>
+            <label for="scScore">Saved score (0-65535)</label>
+            <input type="number" id="scScore" inputmode="numeric" min="0" max="65535">
+          </div>
+          <div>
+            <label for="scLives">Lives (0-9)</label>
+            <input type="number" id="scLives" inputmode="numeric" min="0" max="9">
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="scCont">Continues (0-9)</label>
+            <input type="number" id="scCont" inputmode="numeric" min="0" max="9">
+          </div>
+          <div>
+            <label for="scMed">Medals (0-9)</label>
+            <input type="number" id="scMed" inputmode="numeric" min="0" max="9">
+          </div>
+          <div>
+            <label for="scEm">Emeralds (0-7)</label>
+            <input type="number" id="scEm" inputmode="numeric" min="0" max="7">
+          </div>
+        </div>
+        <div class="note">
+          The code Part One shows at the end of the demo. The game displays the score as the saved value &times; 10.
+          The first key shares the same glyph as the letter O.
+        </div>
+      </div>
+
+      <div class="card" id="dcCard">
+        <div class="row">
+          <div>
+            <label for="dcScore">Saved score (0-50000)</label>
+            <input type="number" id="dcScore" inputmode="numeric" min="0" max="50000">
+          </div>
+          <div>
+            <label for="dcLevel">Campaign progress (next level)</label>
+            <select id="dcLevel"></select>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="dcProg">Time Challenge cleared up to (0-22)</label>
+            <input type="number" id="dcProg" inputmode="numeric" min="0" max="22">
+          </div>
+          <div>
+            <label for="dcExtra">Finish status (Final Fight only)</label>
+            <select id="dcExtra">
+              <option value="0">Not finished</option>
+              <option value="1">Beat the Final Fight (good ending)</option>
+              <option value="2">Score Run cleared</option>
+            </select>
+          </div>
+        </div>
+        <label class="checkbox-row">
+          <input type="checkbox" id="dcDone">
+          100% reached, Score Run unlocked (sets acts cleared to 22)
+        </label>
+        <table id="zoneTable">
+          <thead>
+            <tr>
+              <th>Zone</th>
+              <th>Med A1</th>
+              <th>Med A2</th>
+              <th>Emer</th>
+              <th>TC 1</th>
+              <th>TC 2</th>
+              <th>TC 3</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <div class="row row-spaced">
+          <button id="presetNew">New game</button>
+          <button id="presetAll">Everything unlocked</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="panelDecode" class="hidden">
+      <div class="card">
+        <label for="decodeInput">Password (11 characters)</label>
+        <input
+          type="text"
+          id="decodeInput"
+          maxlength="16"
+          autocomplete="off"
+          autocapitalize="characters"
+          spellcheck="false"
+          placeholder="e.g. paste a code"
+        >
+        <div class="msg" id="decodeMsg"></div>
+        <dl id="decodeOut"></dl>
+        <button id="loadBtn" class="hidden">Load into generator</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
